@@ -1,0 +1,30 @@
+{
+  "eventId": "evt_20261231_002",
+  "occurrenceKey": "2027-01-05T10:00:00+08:00",
+  "state": "needs_action",
+  "headerTitle": "日程邀请",
+  "title": "前端架构组双周同步",
+  "timeDisplay": "1月5日（周二）10:00 - 10:45",
+  "detailUrl": "https://octo.example.com/calendar/events/evt_20261231_002",
+  "updateBanners": [],
+  "repeatLines": [
+    {
+      "text": "每两周周二重复，至 2027年3月30日"
+    }
+  ],
+  "placeRows": [],
+  "meetingLinkRows": [
+    {
+      "label": "会议链接",
+      "linkText": "https://meet.octo.example.com/j/773019204",
+      "url": "https://meet.octo.example.com/j/773019204"
+    }
+  ],
+  "peopleRows": [
+    {
+      "label": "参与人",
+      "summary": "顾言、沈清、许川、唐宁",
+      "extraBadges": [{ "label": "+5" }]
+    }
+  ]
+}

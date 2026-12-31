@@ -1,0 +1,25 @@
+{
+  "eventId": "evt_20261231_008",
+  "occurrenceKey": "2027-01-07T11:00:00+08:00",
+  "state": "cancelled",
+  "headerTitle": "日程邀请",
+  "title": "客户端发版复盘会",
+  "timeDisplay": "1月7日（周四）11:00 - 12:00",
+  "updateBanners": [],
+  "repeatLines": [],
+  "placeRows": [
+    {
+      "label": "地点",
+      "value": "A座 9F · 松柏会议室"
+    }
+  ],
+  "meetingLinkRows": [],
+  "peopleRows": [
+    {
+      "label": "参与人",
+      "summary": "周野、顾言、沈清",
+      "extraBadges": [{ "label": "+1" }]
+    }
+  ],
+  "closedBadgeLabel": "日程已失效"
+}

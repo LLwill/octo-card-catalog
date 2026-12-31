@@ -1,0 +1,287 @@
+{
+  "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+  "type": "AdaptiveCard",
+  "version": "1.5",
+  "body": [
+    {
+      "type": "Container",
+      "spacing": "None",
+      "selectAction": {
+        "type": "Action.OpenUrl",
+        "title": "查看日程详情",
+        "url": "https://octo.example.com/calendar/events/evt_20261231_103"
+      },
+      "items": [
+        {
+          "type": "ColumnSet",
+          "spacing": "None",
+          "verticalContentAlignment": "Center",
+          "columns": [
+            {
+              "type": "Column",
+              "width": "auto",
+              "verticalContentAlignment": "Center",
+              "items": [
+                {
+                  "type": "Image",
+                  "url": "https://cdn.deepminer.com.cn/forge-icon/calendar-accent.svg",
+                  "altText": "日程",
+                  "width": "16px",
+                  "height": "16px",
+                  "spacing": "None"
+                }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "stretch",
+              "spacing": "Small",
+              "verticalContentAlignment": "Center",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "日程提醒",
+                  "size": "Small",
+                  "spacing": "None",
+                  "wrap": false
+                }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "auto",
+              "verticalContentAlignment": "Center",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "id": "octo-badge-accent-status",
+                  "text": "10 分钟后开始",
+                  "size": "Small",
+                  "weight": "Bolder",
+                  "color": "Accent",
+                  "spacing": "None",
+                  "wrap": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "TextBlock",
+          "text": "设计系统周度例会",
+          "size": "Medium",
+          "weight": "Bolder",
+          "spacing": "Small",
+          "wrap": true
+        },
+        {
+          "type": "ColumnSet",
+          "spacing": "Medium",
+          "columns": [
+            {
+              "type": "Column",
+              "width": "60px",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "时间",
+                  "size": "Small",
+                  "isSubtle": true,
+                  "spacing": "None",
+                  "wrap": false
+                }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "stretch",
+              "spacing": "Small",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "今天 15:00 - 15:45",
+                  "size": "Small",
+                  "spacing": "None",
+                  "wrap": true
+                },
+                {
+                  "type": "TextBlock",
+                  "text": "每周五 15:00 - 15:45 重复",
+                  "size": "Small",
+                  "isSubtle": true,
+                  "spacing": "Small",
+                  "wrap": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ColumnSet",
+          "spacing": "Small",
+          "columns": [
+            {
+              "type": "Column",
+              "width": "60px",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "地点",
+                  "size": "Small",
+                  "isSubtle": true,
+                  "spacing": "None",
+                  "wrap": false
+                }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "stretch",
+              "spacing": "Small",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "B座 7F · 晨露讨论室",
+                  "size": "Small",
+                  "spacing": "None",
+                  "wrap": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ColumnSet",
+          "spacing": "Small",
+          "columns": [
+            {
+              "type": "Column",
+              "width": "60px",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "会议链接",
+                  "size": "Small",
+                  "isSubtle": true,
+                  "spacing": "None",
+                  "wrap": false
+                }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "stretch",
+              "spacing": "Small",
+              "items": [
+                {
+                  "type": "ColumnSet",
+                  "spacing": "None",
+                  "columns": [
+                    {
+                      "type": "Column",
+                      "width": "auto",
+                      "selectAction": {
+                        "type": "Action.OpenUrl",
+                        "title": "加入 Octo 视频会议",
+                        "url": "https://meet.octo.example.com/j/618204930"
+                      },
+                      "items": [
+                        {
+                          "type": "TextBlock",
+                          "text": "加入 Octo 视频会议",
+                          "size": "Small",
+                          "color": "Accent",
+                          "spacing": "None",
+                          "wrap": true
+                        }
+                      ]
+                    },
+                    {
+                      "type": "Column",
+                      "width": "stretch",
+                      "items": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ColumnSet",
+          "spacing": "Small",
+          "verticalContentAlignment": "Center",
+          "columns": [
+            {
+              "type": "Column",
+              "width": "60px",
+              "verticalContentAlignment": "Center",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "参与人",
+                  "size": "Small",
+                  "isSubtle": true,
+                  "spacing": "None",
+                  "wrap": false
+                }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "stretch",
+              "spacing": "Small",
+              "verticalContentAlignment": "Center",
+              "items": [
+                {
+                  "type": "ColumnSet",
+                  "spacing": "None",
+                  "verticalContentAlignment": "Center",
+                  "columns": [
+                    {
+                      "type": "Column",
+                      "width": "auto",
+                      "verticalContentAlignment": "Center",
+                      "items": [
+                        {
+                          "type": "TextBlock",
+                          "text": "宋知微、林晚、唐宁",
+                          "size": "Small",
+                          "spacing": "None",
+                          "wrap": true
+                        }
+                      ]
+                    },
+                    {
+                      "type": "Column",
+                      "width": "auto",
+                      "spacing": "Small",
+                      "verticalContentAlignment": "Center",
+                      "items": [
+                        {
+                          "type": "TextBlock",
+                          "id": "octo-badge-neutral-people-more",
+                          "text": "+2",
+                          "size": "Small",
+                          "weight": "Bolder",
+                          "isSubtle": true,
+                          "spacing": "None",
+                          "wrap": false
+                        }
+                      ]
+                    },
+                    {
+                      "type": "Column",
+                      "width": "stretch",
+                      "items": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

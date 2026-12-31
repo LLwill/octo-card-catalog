@@ -1,0 +1,39 @@
+{
+  "eventId": "evt_20261231_004",
+  "occurrenceKey": "2027-01-08T11:00:00+08:00",
+  "state": "needs_action",
+  "headerTitle": "日程邀请",
+  "title": "研发效能周会",
+  "timeDisplay": "1月8日（周五）11:00 - 11:45",
+  "detailUrl": "https://octo.example.com/calendar/events/evt_20261231_004",
+  "updateBanners": [
+    {
+      "text": "系列日程时间与重复规则已更新，请重新确认"
+    }
+  ],
+  "repeatLines": [
+    {
+      "text": "每周五 11:00 - 11:45 重复"
+    }
+  ],
+  "placeRows": [
+    {
+      "label": "地点",
+      "value": "A座 15F · 观星大会议室"
+    }
+  ],
+  "meetingLinkRows": [
+    {
+      "label": "会议链接",
+      "linkText": "加入 Octo 视频会议",
+      "url": "https://meet.octo.example.com/j/601849332"
+    }
+  ],
+  "peopleRows": [
+    {
+      "label": "参与人",
+      "summary": "陈默、陆沉、程予、韩枫、姜宁",
+      "extraBadges": [{ "label": "+8" }]
+    }
+  ]
+}

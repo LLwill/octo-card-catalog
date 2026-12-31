@@ -1,0 +1,35 @@
+{
+  "eventId": "evt_20261231_003",
+  "occurrenceKey": "2027-01-06T16:00:00+08:00",
+  "state": "needs_action",
+  "headerTitle": "日程邀请",
+  "title": "日程模块交互走查",
+  "timeDisplay": "1月6日（周三）16:00 - 17:00",
+  "detailUrl": "https://octo.example.com/calendar/events/evt_20261231_003",
+  "updateBanners": [
+    {
+      "text": "单场日程时间已调整（原 1月6日 14:00），请重新确认"
+    }
+  ],
+  "repeatLines": [],
+  "placeRows": [
+    {
+      "label": "地点",
+      "value": "B座 8F · 梧桐讨论室"
+    }
+  ],
+  "meetingLinkRows": [
+    {
+      "label": "会议链接",
+      "linkText": "加入 Octo 视频会议",
+      "url": "https://meet.octo.example.com/j/552901847"
+    }
+  ],
+  "peopleRows": [
+    {
+      "label": "参与人",
+      "summary": "林晚、宋知微、周野",
+      "extraBadges": []
+    }
+  ]
+}

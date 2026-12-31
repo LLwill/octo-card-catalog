@@ -1,0 +1,35 @@
+{
+  "eventId": "evt_20261231_101",
+  "occurrenceKey": "2027-01-05T14:00:00+08:00",
+  "state": "reminder",
+  "headerTitle": "日程提醒",
+  "title": "Q1 产品路线图评审会",
+  "timeDisplay": "今天 14:00 - 15:30",
+  "detailUrl": "https://octo.example.com/calendar/events/evt_20261231_101",
+  "updateBanners": [],
+  "repeatLines": [],
+  "placeRows": [
+    {
+      "label": "地点",
+      "value": "A座 12F · 玉兰会议室"
+    }
+  ],
+  "meetingLinkRows": [
+    {
+      "label": "会议链接",
+      "linkText": "加入 Octo 视频会议",
+      "url": "https://meet.octo.example.com/j/894201553"
+    }
+  ],
+  "peopleRows": [
+    {
+      "label": "参与人",
+      "summary": "林晚、周野、陈默、苏禾",
+      "extraBadges": [{ "label": "+4" }]
+    }
+  ],
+  "goodBadges": [],
+  "warningBadges": [],
+  "attentionBadges": [],
+  "accentBadges": [{ "label": "15 分钟后开始" }]
+}
