@@ -1,0 +1,30 @@
+{
+  "eventId": "evt_20261231_009",
+  "occurrenceKey": "2027-01-11T10:00:00+08:00",
+  "state": "event_cancelled",
+  "headerTitle": "日程邀请",
+  "title": "旧版日历迁移专项站会",
+  "timeDisplay": "1月11日（周一）10:00 - 10:30",
+  "updateBanners": [],
+  "repeatLines": [
+    {
+      "text": "每周一、周三重复（整个系列已取消）"
+    }
+  ],
+  "placeRows": [],
+  "meetingLinkRows": [
+    {
+      "label": "会议链接",
+      "linkText": "https://meet.octo.example.com/j/304918276",
+      "url": "https://meet.octo.example.com/j/304918276"
+    }
+  ],
+  "peopleRows": [
+    {
+      "label": "参与人",
+      "summary": "陈默、林晚、许川、姜宁",
+      "extraBadges": [{ "label": "+6" }]
+    }
+  ],
+  "closedBadgeLabel": "日程已取消"
+}

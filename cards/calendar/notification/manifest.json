@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "id": "calendar.notification",
+  "name": "日程通知",
+  "version": "0.1.0",
+  "contractVersion": "1.0.0",
+  "adaptiveCardVersion": "1.5",
+  "renderProfile": "octo-chat@1.2.0-rc.4",
+  "renderProfileCompatibility": "octo-chat/v1",
+  "defaultLocale": "zh-CN",
+  "dataSchema": "contract/data.schema.json",
+  "views": {
+    "pending": {
+      "wireProfile": "octo/v2",
+      "states": ["needs_action"],
+      "submit_actions": ["rsvp_decline", "rsvp_tentative", "rsvp_accept"],
+      "template": "templates/pending.template.json",
+      "samples": [
+        "samples/01-pending-normal.json",
+        "samples/02-pending-recurring.json",
+        "samples/03-pending-rescheduled-single.json",
+        "samples/04-pending-rescheduled-series.json"
+      ]
+    },
+    "active": {
+      "wireProfile": "octo/v1",
+      "states": ["accepted", "tentative", "declined", "reminder"],
+      "template": "templates/active.template.json",
+      "samples": [
+        "samples/05-active-accepted-exception.json",
+        "samples/06-active-tentative.json",
+        "samples/07-active-declined.json",
+        "samples/08-active-reminder-15min.json",
+        "samples/09-active-reminder-in-progress.json",
+        "samples/10-active-reminder-recurring.json"
+      ]
+    },
+    "closed": {
+      "wireProfile": "octo/v1",
+      "states": ["cancelled", "event_cancelled", "modified"],
+      "template": "templates/closed.template.json",
+      "samples": [
+        "samples/11-closed-modified.json",
+        "samples/12-closed-removed-attendee.json",
+        "samples/13-closed-cancelled-series.json"
+      ]
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "eventId": "evt_20261231_007",
+  "occurrenceKey": "2027-01-09T10:30:00+08:00",
+  "state": "declined",
+  "headerTitle": "日程邀请",
+  "title": "外部供应商方案初筛",
+  "timeDisplay": "1月9日（周六）10:30 - 11:30",
+  "detailUrl": "https://octo.example.com/calendar/events/evt_20261231_007",
+  "updateBanners": [],
+  "repeatLines": [],
+  "placeRows": [
+    {
+      "label": "地点",
+      "value": "A座 3F · 访客洽谈室 2"
+    }
+  ],
+  "meetingLinkRows": [],
+  "peopleRows": [
+    {
+      "label": "参与人",
+      "summary": "程予、韩枫",
+      "extraBadges": []
+    }
+  ],
+  "goodBadges": [],
+  "warningBadges": [],
+  "attentionBadges": [{ "label": "已拒绝" }],
+  "accentBadges": []
+}

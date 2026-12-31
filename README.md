@@ -70,7 +70,8 @@ version packages:
 
 - `docs.access-request` - document access request;
 - `ai.decision-action` - action selection and confirmation;
-- `ai.reasoning-process` - reasoning progress and result states.
+- `ai.reasoning-process` - reasoning progress and result states;
+- `calendar.notification` - calendar invitation, update, reminder and closed states.
 
 The Card root remains available for the next draft iteration. Directories under
 `versions/` are immutable release candidates and are published by the Catalog

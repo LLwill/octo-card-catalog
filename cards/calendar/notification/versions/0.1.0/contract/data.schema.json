@@ -1,0 +1,314 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "日程通知卡统一数据契约",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "eventId",
+    "occurrenceKey",
+    "state",
+    "headerTitle",
+    "title",
+    "timeDisplay",
+    "updateBanners",
+    "repeatLines",
+    "placeRows",
+    "meetingLinkRows",
+    "peopleRows"
+  ],
+  "properties": {
+    "eventId": {
+      "type": "string",
+      "minLength": 1,
+      "description": "日程唯一 ID，用于 RSVP 提交与回写定位",
+      "examples": ["evt_20261231_001"]
+    },
+    "occurrenceKey": {
+      "type": "string",
+      "minLength": 1,
+      "description": "日程场次键（单场或重复实例标识）",
+      "examples": ["2027-01-05T14:00:00+08:00"]
+    },
+    "state": {
+      "type": "string",
+      "enum": [
+        "needs_action",
+        "accepted",
+        "tentative",
+        "declined",
+        "reminder",
+        "cancelled",
+        "event_cancelled",
+        "modified"
+      ],
+      "description": "当前卡片对应的日程通知业务状态"
+    },
+    "headerTitle": {
+      "type": "string",
+      "enum": ["日程邀请", "日程提醒"],
+      "description": "顶栏业务类型标题（日程邀请 / 日程提醒）"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "description": "日程主题",
+      "examples": ["Q1 产品路线图评审会"]
+    },
+    "timeDisplay": {
+      "type": "string",
+      "minLength": 1,
+      "description": "格式化后的日期与起止时间展示文本",
+      "examples": ["1月5日（周二）14:00 - 15:30"]
+    },
+    "detailUrl": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://",
+      "description": "打开日程详情页的受信任 HTTPS 链接（pending/active 必填）",
+      "examples": ["https://octo.example.com/calendar/events/evt_20261231_001"]
+    },
+    "updateBanners": {
+      "type": "array",
+      "maxItems": 1,
+      "description": "可选改期/变更提示条（0 或 1 项，仅 pending 视图展示）",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["text"],
+        "properties": {
+          "text": {
+            "type": "string",
+            "minLength": 1,
+            "description": "紧凑改期提示文案"
+          }
+        }
+      }
+    },
+    "repeatLines": {
+      "type": "array",
+      "maxItems": 2,
+      "description": "可选重复规则或例外日期说明（0~2 项）",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["text"],
+        "properties": {
+          "text": {
+            "type": "string",
+            "minLength": 1,
+            "description": "重复规律或例外说明文本"
+          }
+        }
+      }
+    },
+    "placeRows": {
+      "type": "array",
+      "maxItems": 1,
+      "description": "可选地点信息行（0 或 1 项）",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["label", "value"],
+        "properties": {
+          "label": {
+            "type": "string",
+            "minLength": 1,
+            "description": "左侧标签文本，如 地点"
+          },
+          "value": {
+            "type": "string",
+            "minLength": 1,
+            "description": "会议室或地点名称"
+          }
+        }
+      }
+    },
+    "meetingLinkRows": {
+      "type": "array",
+      "maxItems": 1,
+      "description": "可选线上会议链接行（0 或 1 项）",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["label", "linkText", "url"],
+        "properties": {
+          "label": {
+            "type": "string",
+            "minLength": 1,
+            "description": "左侧标签文本，如 会议链接"
+          },
+          "linkText": {
+            "type": "string",
+            "minLength": 1,
+            "description": "展示的会议入口文案或链接文本"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://",
+            "description": "受信任的 HTTPS 会议链接"
+          }
+        }
+      }
+    },
+    "peopleRows": {
+      "type": "array",
+      "maxItems": 1,
+      "description": "可选参与人信息行（0 或 1 项）",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["label", "summary", "extraBadges"],
+        "properties": {
+          "label": {
+            "type": "string",
+            "minLength": 1,
+            "description": "左侧标签文本，如 参与人"
+          },
+          "summary": {
+            "type": "string",
+            "minLength": 1,
+            "description": "参与人姓名列表摘要"
+          },
+          "extraBadges": {
+            "type": "array",
+            "maxItems": 1,
+            "description": "超出折叠人数时的 +N 胶囊（0 或 1 项）",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["label"],
+              "properties": {
+                "label": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "折叠人数胶囊文案，如 +3"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "goodBadges": {
+      "type": "array",
+      "maxItems": 1,
+      "description": "已接受绿色语义胶囊（仅 accepted 为 1 项，其余为 0 项）",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["label"],
+        "properties": {
+          "label": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "warningBadges": {
+      "type": "array",
+      "maxItems": 1,
+      "description": "已待定深琥珀语义胶囊（仅 tentative 为 1 项，其余为 0 项）",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["label"],
+        "properties": {
+          "label": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "attentionBadges": {
+      "type": "array",
+      "maxItems": 1,
+      "description": "已拒绝红色语义胶囊（仅 declined 为 1 项，其余为 0 项）",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["label"],
+        "properties": {
+          "label": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "accentBadges": {
+      "type": "array",
+      "maxItems": 1,
+      "description": "日程提醒提前量/进行中紫色胶囊（仅 reminder 为 1 项，其余为 0 项）",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["label"],
+        "properties": {
+          "label": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "closedBadgeLabel": {
+      "type": "string",
+      "minLength": 1,
+      "description": "失效/取消态右上角中性胶囊文案（如 日程已失效、日程已取消）",
+      "examples": ["日程已失效", "日程已取消"]
+    }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "state": { "const": "needs_action" } } },
+      "then": { "required": ["detailUrl"] }
+    },
+    {
+      "if": { "properties": { "state": { "const": "accepted" } } },
+      "then": {
+        "required": ["detailUrl", "goodBadges", "warningBadges", "attentionBadges", "accentBadges"],
+        "properties": {
+          "goodBadges": { "minItems": 1, "maxItems": 1 },
+          "warningBadges": { "maxItems": 0 },
+          "attentionBadges": { "maxItems": 0 },
+          "accentBadges": { "maxItems": 0 }
+        }
+      }
+    },
+    {
+      "if": { "properties": { "state": { "const": "tentative" } } },
+      "then": {
+        "required": ["detailUrl", "goodBadges", "warningBadges", "attentionBadges", "accentBadges"],
+        "properties": {
+          "goodBadges": { "maxItems": 0 },
+          "warningBadges": { "minItems": 1, "maxItems": 1 },
+          "attentionBadges": { "maxItems": 0 },
+          "accentBadges": { "maxItems": 0 }
+        }
+      }
+    },
+    {
+      "if": { "properties": { "state": { "const": "declined" } } },
+      "then": {
+        "required": ["detailUrl", "goodBadges", "warningBadges", "attentionBadges", "accentBadges"],
+        "properties": {
+          "goodBadges": { "maxItems": 0 },
+          "warningBadges": { "maxItems": 0 },
+          "attentionBadges": { "minItems": 1, "maxItems": 1 },
+          "accentBadges": { "maxItems": 0 }
+        }
+      }
+    },
+    {
+      "if": { "properties": { "state": { "const": "reminder" } } },
+      "then": {
+        "required": ["detailUrl", "goodBadges", "warningBadges", "attentionBadges", "accentBadges"],
+        "properties": {
+          "goodBadges": { "maxItems": 0 },
+          "warningBadges": { "maxItems": 0 },
+          "attentionBadges": { "maxItems": 0 },
+          "accentBadges": { "minItems": 1, "maxItems": 1 }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "state": { "enum": ["cancelled", "event_cancelled", "modified"] }
+        }
+      },
+      "then": { "required": ["closedBadgeLabel"] }
+    }
+  ]
+}

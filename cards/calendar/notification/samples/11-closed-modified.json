@@ -1,0 +1,31 @@
+{
+  "eventId": "evt_20261231_003",
+  "occurrenceKey": "2027-01-06T14:00:00+08:00",
+  "state": "modified",
+  "headerTitle": "日程邀请",
+  "title": "日程模块交互走查",
+  "timeDisplay": "1月6日（周三）14:00 - 15:00",
+  "updateBanners": [],
+  "repeatLines": [],
+  "placeRows": [
+    {
+      "label": "地点",
+      "value": "B座 8F · 梧桐讨论室"
+    }
+  ],
+  "meetingLinkRows": [
+    {
+      "label": "会议链接",
+      "linkText": "https://meet.octo.example.com/j/552901847",
+      "url": "https://meet.octo.example.com/j/552901847"
+    }
+  ],
+  "peopleRows": [
+    {
+      "label": "参与人",
+      "summary": "林晚、宋知微、周野",
+      "extraBadges": []
+    }
+  ],
+  "closedBadgeLabel": "日程已失效"
+}

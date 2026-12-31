@@ -1,0 +1,318 @@
+{
+  "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+  "type": "AdaptiveCard",
+  "version": "1.5",
+  "body": [
+    {
+      "type": "Container",
+      "spacing": "None",
+      "selectAction": {
+        "type": "Action.OpenUrl",
+        "title": "查看日程详情",
+        "url": "https://octo.example.com/calendar/events/evt_20261231_001"
+      },
+      "items": [
+        {
+          "type": "ColumnSet",
+          "spacing": "None",
+          "verticalContentAlignment": "Center",
+          "columns": [
+            {
+              "type": "Column",
+              "width": "auto",
+              "verticalContentAlignment": "Center",
+              "items": [
+                {
+                  "type": "Image",
+                  "url": "https://cdn.deepminer.com.cn/forge-icon/calendar-accent.svg",
+                  "altText": "日程",
+                  "width": "16px",
+                  "height": "16px",
+                  "spacing": "None"
+                }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "stretch",
+              "spacing": "Small",
+              "verticalContentAlignment": "Center",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "日程邀请",
+                  "size": "Small",
+                  "spacing": "None",
+                  "wrap": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "TextBlock",
+          "text": "Q1 产品路线图评审会",
+          "size": "Medium",
+          "weight": "Bolder",
+          "spacing": "Small",
+          "wrap": true
+        },
+        {
+          "type": "ColumnSet",
+          "spacing": "Medium",
+          "columns": [
+            {
+              "type": "Column",
+              "width": "60px",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "时间",
+                  "size": "Small",
+                  "isSubtle": true,
+                  "spacing": "None",
+                  "wrap": false
+                }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "stretch",
+              "spacing": "Small",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "1月5日（周二）14:00 - 15:30",
+                  "size": "Small",
+                  "spacing": "None",
+                  "wrap": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ColumnSet",
+          "spacing": "Small",
+          "columns": [
+            {
+              "type": "Column",
+              "width": "60px",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "地点",
+                  "size": "Small",
+                  "isSubtle": true,
+                  "spacing": "None",
+                  "wrap": false
+                }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "stretch",
+              "spacing": "Small",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "A座 12F · 玉兰会议室",
+                  "size": "Small",
+                  "spacing": "None",
+                  "wrap": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ColumnSet",
+          "spacing": "Small",
+          "columns": [
+            {
+              "type": "Column",
+              "width": "60px",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "会议链接",
+                  "size": "Small",
+                  "isSubtle": true,
+                  "spacing": "None",
+                  "wrap": false
+                }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "stretch",
+              "spacing": "Small",
+              "items": [
+                {
+                  "type": "ColumnSet",
+                  "spacing": "None",
+                  "columns": [
+                    {
+                      "type": "Column",
+                      "width": "auto",
+                      "selectAction": {
+                        "type": "Action.OpenUrl",
+                        "title": "加入 Octo 视频会议",
+                        "url": "https://meet.octo.example.com/j/894201553"
+                      },
+                      "items": [
+                        {
+                          "type": "TextBlock",
+                          "text": "加入 Octo 视频会议",
+                          "size": "Small",
+                          "color": "Accent",
+                          "spacing": "None",
+                          "wrap": true
+                        }
+                      ]
+                    },
+                    {
+                      "type": "Column",
+                      "width": "stretch",
+                      "items": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ColumnSet",
+          "spacing": "Small",
+          "verticalContentAlignment": "Center",
+          "columns": [
+            {
+              "type": "Column",
+              "width": "60px",
+              "verticalContentAlignment": "Center",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "参与人",
+                  "size": "Small",
+                  "isSubtle": true,
+                  "spacing": "None",
+                  "wrap": false
+                }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "stretch",
+              "spacing": "Small",
+              "verticalContentAlignment": "Center",
+              "items": [
+                {
+                  "type": "ColumnSet",
+                  "spacing": "None",
+                  "verticalContentAlignment": "Center",
+                  "columns": [
+                    {
+                      "type": "Column",
+                      "width": "auto",
+                      "verticalContentAlignment": "Center",
+                      "items": [
+                        {
+                          "type": "TextBlock",
+                          "text": "林晚、周野、陈默、苏禾、陆沉",
+                          "size": "Small",
+                          "spacing": "None",
+                          "wrap": true
+                        }
+                      ]
+                    },
+                    {
+                      "type": "Column",
+                      "width": "auto",
+                      "spacing": "Small",
+                      "verticalContentAlignment": "Center",
+                      "items": [
+                        {
+                          "type": "TextBlock",
+                          "id": "octo-badge-neutral-people-more",
+                          "text": "+3",
+                          "size": "Small",
+                          "weight": "Bolder",
+                          "isSubtle": true,
+                          "spacing": "None",
+                          "wrap": false
+                        }
+                      ]
+                    },
+                    {
+                      "type": "Column",
+                      "width": "stretch",
+                      "items": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "Container",
+      "id": "octo-surface-footer-default-actions",
+      "style": "emphasis",
+      "bleed": true,
+      "separator": true,
+      "spacing": "Large",
+      "items": [
+        {
+          "type": "ActionSet",
+          "spacing": "None",
+          "horizontalAlignment": "Right",
+          "actions": [
+            {
+              "type": "Action.Submit",
+              "id": "rsvp_decline",
+              "title": "拒绝",
+              "style": "destructive",
+              "associatedInputs": "none",
+              "data": {
+                "action": "rsvp",
+                "decision": "declined",
+                "eventId": "evt_20261231_001",
+                "occurrenceKey": "2027-01-05T14:00:00+08:00"
+              }
+            },
+            {
+              "type": "Action.Submit",
+              "id": "rsvp_tentative",
+              "title": "待定",
+              "style": "default",
+              "associatedInputs": "none",
+              "data": {
+                "action": "rsvp",
+                "decision": "tentative",
+                "eventId": "evt_20261231_001",
+                "occurrenceKey": "2027-01-05T14:00:00+08:00"
+              }
+            },
+            {
+              "type": "Action.Submit",
+              "id": "rsvp_accept",
+              "title": "接受",
+              "style": "positive",
+              "associatedInputs": "none",
+              "data": {
+                "action": "rsvp",
+                "decision": "accepted",
+                "eventId": "evt_20261231_001",
+                "occurrenceKey": "2027-01-05T14:00:00+08:00"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

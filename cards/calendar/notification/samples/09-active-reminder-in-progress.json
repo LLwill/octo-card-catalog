@@ -1,0 +1,30 @@
+{
+  "eventId": "evt_20261231_102",
+  "occurrenceKey": "2027-01-05T16:00:00+08:00",
+  "state": "reminder",
+  "headerTitle": "日程提醒",
+  "title": "日历推送链路压测联调",
+  "timeDisplay": "今天 16:00 - 17:00",
+  "detailUrl": "https://octo.example.com/calendar/events/evt_20261231_102",
+  "updateBanners": [],
+  "repeatLines": [],
+  "placeRows": [],
+  "meetingLinkRows": [
+    {
+      "label": "会议链接",
+      "linkText": "立即进入 Octo 视频会议",
+      "url": "https://meet.octo.example.com/j/773019991"
+    }
+  ],
+  "peopleRows": [
+    {
+      "label": "参与人",
+      "summary": "顾言、沈清、许川",
+      "extraBadges": []
+    }
+  ],
+  "goodBadges": [],
+  "warningBadges": [],
+  "attentionBadges": [],
+  "accentBadges": [{ "label": "日程正在进行" }]
+}
